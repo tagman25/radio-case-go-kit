@@ -1,2 +1,18 @@
-# radio-case-go-kit
-3D printable mounting brackets for an Icom IC-7110 + LDG AT-200 ProII radio go-box in an Apache 4800 case
+# Radio Case Go-Kit
+
+3D printable mounting brackets for an Icom IC-7110 (base + head) and LDG AT-200 ProII auto tuner in an Apache 4800 hard case.
+
+## Files
+- `rf_fixed_cradle_final.stl` - Fixed cradle for the IC-7110 RF/base unit (open at rear for connectors)
+- `tuner_hinge_base_final.stl` - Base plate with hinge and velcro slots for the tuner
+- `tuner_tilt_plate_final.stl` - Tilt plate for the tuner (angles front up ~30-35°)
+- `head_lid_mount_plate.stl` - Plate that mounts to the rear of the IC-7110 control head (1/4-20 + AMPS holes) and hinges to the case lid
+
+## Notes
+- Designed for PETG or stronger filament
+- Hinge pins: M3 bolts or printed pins (3.3 mm holes)
+- Head uses factory rear mounting points
+- Tuner secured flat with velcro for transport
+- Screen protected by folding into lid foam when case is closed
+
+Dimensions based on published specs. Test fit and adjust as needed once you have the actual hardware.
