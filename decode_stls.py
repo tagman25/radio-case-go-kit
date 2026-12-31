@@ -4,7 +4,7 @@ import base64
 import os
 
 files = [
-    "rf_fixed_cradle_final.stl.b64",
+    "rf_fixed_cradle_velcro.stl.b64",
     "tuner_hinge_base_final.stl.b64",
     "tuner_tilt_plate_final.stl.b64",
     "head_lid_mount_plate.stl.b64",
