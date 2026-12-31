@@ -3,6 +3,13 @@
 3D printable mounting brackets for an Icom IC-7110 (base + head) and LDG AT-200 ProII auto tuner in an Apache 4800 hard case.
 
 ## Files
+The STL files are stored as base64 (`.stl.b64`) so they can be committed as text. Run the decoder:
+
+```bash
+python3 decode_stls.py
+```
+
+This produces:
 - `rf_fixed_cradle_final.stl` - Fixed cradle for the IC-7110 RF/base unit (open at rear for connectors)
 - `tuner_hinge_base_final.stl` - Base plate with hinge and velcro slots for the tuner
 - `tuner_tilt_plate_final.stl` - Tilt plate for the tuner (angles front up ~30-35°)
@@ -16,3 +23,5 @@
 - Screen protected by folding into lid foam when case is closed
 
 Dimensions based on published specs. Test fit and adjust as needed once you have the actual hardware.
+
+Repo: https://github.com/tagman25/radio-case-go-kit
